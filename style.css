@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://giffiles.alphacoders.com/130/130288.gif');
+    margin: 0;
+}
+
+header {
+    border: dotted 3px rgb(85, 88, 248);
+    text-align: center;
+    padding: 10px;
+}
+
+.A { color: red; }
+.L { color: rgb(112, 247, 112); }
+.O { color: rgb(247, 226, 108); }
+.l { color: rgb(247, 105, 148); }
+.a { color: rgb(60, 109, 245); }
+
+
+.container-pagina {
+    display: flex;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(40, 130, 233);
+   
+    background-color: rgb(255, 190, 190);
+}
+
+
+nav {
+    flex-basis: 200px;
+    background-color: rgb(255, 190, 190);
+    padding: 20px;
+    position: static;
+}
+
+nav h2 {
+    color:rgb(40, 130, 233);
+    background-color: transparent;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 15px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.coluna-pokemons {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.623);
+    border: 2px solid #ccc; 
+}
+
+article img {
+    width: 150px;
+    height: auto;
+}
+
+article ul {
+    flex: 1;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.pokemon-info {
+    flex: 1;
+}
+
+#filho1 {
+    color: rgb(43, 220, 226);
+    border: 3px dashed #f38bdd;
+}
+#filha2 {
+    color: rgb(48, 197, 35);
+    border-color: #32CD32;
+}
+#filha3 {
+    color: rgb(179, 0, 179);
+    border-color: #f1709b;
+}
+#filha4 {
+    color: rgb(248, 65, 65);
+    border: 3px dashed #72d8f7;
+}
+#filha5 {
+    color: rgb(255, 128, 105);
+    border-color: #93e993;
+}
+#filhe6 {
+    color:rgb(115, 174, 189);
+    border-color: #90bbd3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #96c5e0;;
+}
+
+footer p::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #96c5e0; 
+}
+
+article ~ article {
+    border-style: dashed;
+}

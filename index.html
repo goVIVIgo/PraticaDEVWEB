@@ -1,0 +1,185 @@
+<!--
+    RESPOSTA DO CONFLITO 1:Inline vs. Geral
+
+    A regra 'h3' tenta deixar o texto de todos os títulos branco.
+    Só que no HTML, cada h3 tem seu próprio estilo na tag (style="..."), que é tipo o "chefe".
+    O chefão sempre manda mais, ignorando a regra geral. É por isso que o fundo rosa
+    (da regra geral) pega em todos, mas a COR DO TEXTO é a que o h3 mandou em cada tag.
+
+    Estilos dos Pokémon por ID:
+
+    RESPOSTA DO CONFLITO 2: ID vs. Tag
+
+    Aqui é sobre "quem é mais importante". A regra da tag 'article' vale pra todo mundo.
+    Mas a regra com ID (ex: #filha2) é super específica, é como chamar o Pokémon pelo nome.
+
+    O CSS sempre dá preferência para a regra mais específica. Por isso, a cor da borda
+    que eu defini no ID de cada um "ganha" da cor cinza da regra geral 'article'.
+
+    RESPOSTA DO CONFLITO 3: O último comando vence
+
+    Primeiro, eu disse que a 'border-color' era rosa. Mas logo depois, usou o comando 'border: 3px dashed;'.
+    Esse comando 'border' é um atalho que mexe em TUDO da borda (largura, estilo e cor).
+
+    Como eu não falei a cor de novo no atalho, ele "resetou" a cor para o padrão.
+    No CSS, quem fala por último sobre a mesma coisa, geralmente vence.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        h2 {
+            text-align: center;
+            color: rgb(2, 142, 177);
+            background-color: rgb(255, 190, 190);
+        }
+        nav a:link {
+            color: #8A2BE2; 
+            font-weight: bold;
+        }
+        nav a:visited {
+            color: #6A1B9A; 
+            text-decoration: none;
+        }
+        h3 {
+            text-align: center;
+            color: rgb(255, 255, 255);
+            background-color: rgb(255, 105, 180);
+            display: inline-block;
+            padding: 5px 15px;
+        }
+        h3:hover {
+            background-color: rgb(255, 20, 147);
+            cursor: pointer;
+        }
+    </style>
+    <title>Time de Alola</title>
+</head>
+<body>
+    <header>
+        <h1>
+            <span class="A">A</span><span class="L">L</span><span class="O">O</span><span class="l">L</span><span class="a">A</span>
+        </h1>
+    </header>
+
+    <h1>Meu time de Alola</h1>
+
+    <div class="container-pagina">
+
+        <nav>
+            <h2>Minhas meninas:</h2>
+            <ul>
+                <li><a href="#filho1" style="color: #e676f0;">Neptuna (primarina)</a></li>
+                <li><a href="#filha2" style="color: rgb(37, 221, 46);">Zelenaya Roz (tsareena)</a></li>
+                <li><a href="#filha3" style="color: #8A2BE2;">RaTimBum (palossand)</a></li>
+                <li><a href="#filha4" style="color: #54c2f5;">Alyal (salamence)</a></li>
+                <li><a href="#filha5" style="color: rgb(100, 236, 123);">Pepino (tyranitar)</a></li>
+                <li><a href="#filhe6" style="color: rgb(83, 115, 141);">HEAVY METAL (metagross)</a></li>
+            </ul>
+        </nav>
+        
+        <main>
+            <div class="coluna-pokemons">
+                <article id="filho1">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/primarina.gif" alt="Primarina" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/primarina" target="_blank">
+                            <h3 style="color: rgb(43, 220, 226);">Neptuna - Primarina</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #730</li>
+                            <li><strong>Tipo:</strong> Água / Fada</li>
+                            <li><strong>Habilidade:</strong> Torrent</li>
+                            <li><strong>Sobre o pokémon:</strong> Carregou o time de maricas nas costas (e não veio fêmea).</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="filha2">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/tsareena.gif" alt="Tsareena" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/tsareena" target="_blank">
+                            <h3 style="color: rgb(116, 226, 43);">Zelenaya Roz - Tsareena</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #763</li>
+                            <li><strong>Tipo:</strong> Grama</li>
+                            <li><strong>Habilidade:</strong> Queenly Majesty</li>
+                            <li><strong>Sobre o pokémon:</strong> Perdia todas so tava ai pra ser bonita.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="filha3">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/palossand.gif" alt="Palossand" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/palossand" target="_blank">
+                            <h3 style="color: rgb(183, 43, 226);">RaTimBum - Palossand</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #770</li>
+                            <li><strong>Tipo:</strong> Fantasma / Terra</li>
+                            <li><strong>Habilidade:</strong> Water Compaction</li>
+                            <li><strong>Sobre o pokémon:</strong> Eu peguei quase sem querer cutucando uns treco na areia e fiquei com pena de jogar fora</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="coluna-pokemons">
+                <article id="filha4">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/salamence.gif" alt="Salamence" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/salamence" target="_blank">
+                            <h3 style="color: rgb(117, 176, 252);">Alyal - Salamence</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #373</li>
+                            <li><strong>Tipo:</strong> Dragão / Voador</li>
+                            <li><strong>Habilidade:</strong> Intimidate</li>
+                            <li><strong>Sobre o pokémon:</strong> Eu peguei por ela me lembrar muito da minha cachorrinha que morreu, eu sinto muita falta dela...</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="filha5">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/tyranitar.gif" alt="Tyranitar" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/tyranitar" target="_blank">
+                            <h3 style="color: rgb(63, 214, 138);">Pepino - Tyranitar</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #248</li>
+                            <li><strong>Tipo:</strong> Pedra / Sombrio</li>
+                            <li><strong>Habilidade:</strong> Sand Stream</li>
+                            <li><strong>Sobre o pokémon:</strong> Não fez nada nesse time era tão escorado que eu quase categorizava ela como homem...</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article id="filhe6">
+                    <img src="https://play.pokemonshowdown.com/sprites/ani/metagross.gif" alt="Metagross" width="250">
+                    <div class="pokemon-info">
+                        <a href="https://www.pokemon.com/br/pokedex/metagross" target="_blank">
+                            <h3 style="color: rgb(105, 169, 212);">HEAVY METAL - Metagross</h3>
+                        </a>
+                        <ul>
+                            <li><strong>Pokédex:</strong> #376</li>
+                            <li><strong>Tipo:</strong> Aço / Psíquico</li>
+                            <li><strong>Habilidade:</strong> Clear Body</li>
+                            <li><strong>Sobre o pokémon:</strong> Ele eh esquisitinho porém bastante simpático ok...</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+    </div> <footer>
+        <p>Sou mãe delas e não aceito criticas!!!</p>
+    </footer>
+</body>
+</html>
